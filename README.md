@@ -12,6 +12,6 @@
 - AI is a universal tool.
 - I wish I was a design engineer, but I never knew what to do with Figma.
 
-- ### BACKGROUND
+### BACKGROUND
 - Economist (never graduated), I produce a lot of throwaway stuff.
 - Though frequently unemployed, my practice is everything to me.

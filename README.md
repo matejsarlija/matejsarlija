@@ -2,7 +2,7 @@
 
 - 📫 matejsarlija1@gmail.com
 
-- Learner.
+- 
 - ~ "I look for value, wherever it can be found."
 
 ### HOW I WORK WITH AI
@@ -13,5 +13,8 @@
 - I wish I was a design engineer, but I never knew what to do with Figma.
 
 ### BACKGROUND
-- Economist (never graduated), I produce a lot of throwaway stuff.
+- Economist (never graduated)
+
+### RANDOM
 - Though frequently unemployed, my practice is everything to me.
+- Learner.

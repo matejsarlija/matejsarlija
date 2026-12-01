@@ -10,7 +10,7 @@
 - I am either working on a prompt, or I am (briefly) in respite from thinking about a prompt.
 
 - AI is a universal tool.
-- I wish I was a design engineer, but I never knew what to do with Figma.
+- I wish I was a designer, but I never knew what to do with Figma.
 
 ### BACKGROUND
 - Economist (never graduated)

@@ -16,5 +16,4 @@
 - Economist (never graduated)
 
 ### RANDOM
-- Though frequently unemployed, my practice is everything to me.
 - Learner.
